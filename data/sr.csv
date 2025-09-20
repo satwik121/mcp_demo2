@@ -1,0 +1,21 @@
+sr_id,sr_description,sr_comments
+1,"Unable to access SAP HANA system","[Requester]: I am unable to log in to SAP HANA since morning. 
+[Agent]: Can you please share the exact error message? 
+[Requester]: It says 'Invalid Credentials', but I am sure my password is correct. 
+[Agent]: I will reset your password and share new credentials. Please try again. 
+[Requester]: Thanks, I am able to log in now. 
+[Agent]: Glad to hear! Closing this ticket."
+2,"Report generation taking too long","[Requester]: The monthly sales report is taking more than 30 minutes to generate. 
+[Agent]: Can you confirm which report ID you are running? 
+[Requester]: Report ID 2025-SALES-Q3. 
+[Agent]: I checked, the data volume is huge. I will optimize the query. 
+[Requester]: Please do, it’s urgent. 
+[Agent]: Query optimized, it now runs in under 5 minutes. 
+[Requester]: Perfect, thank you."
+3,"Email notifications not received","[Requester]: I am not receiving any email notifications from the system. 
+[Agent]: Did you check the spam/junk folder? 
+[Requester]: Yes, nothing there. 
+[Agent]: I checked the logs, your email server rejected our mails. I will whitelist your domain. 
+[Requester]: Okay, please try again. 
+[Agent]: Done, can you confirm? 
+[Requester]: Yes, I just received a notification. Thanks!"
